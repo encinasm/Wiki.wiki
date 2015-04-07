@@ -16,7 +16,17 @@ Una lengua es a menudo declarada muerta incluso antes de que el último hablante
 
 la muerte de las lenguas puede ser rápida cuando a los niños se les enseña a evitar el lenguaje de sus padres por razones tales como las oportunidades de trabajo y la situación social. En otras ocasiones, las lenguas minoritarias sobreviven mucho mejor, por ejemplo, cuando los hablantes tratan de aislarse contra una población mayoritaria. A menudo, especialmente históricamente, los gobiernos han tratado de promover la muerte de las lenguas, ya que no querían tener las lenguas minoritarias.
 
-== consecuencias sobre la gramática. ==
+== Consecuencias en la gramática. ==
 
 
-Durante la pérdida de la lengua, la lengua que se está perdiendo en general sufre cambios como ponentes hacen su lenguaje más similar a la lengua que están cambiando a. Este proceso de cambio ha sido descrito por Appel (1983) en dos categorías, a pesar de que no son mutuamente excluyentes. A menudo altavoces reemplazan elementos de su propia lengua con algo de la lengua que se están desplazando hacia. Además, si su lengua de herencia tiene un elemento que el nuevo idioma no lo hace, los altavoces pueden caer.
+Durante la pérdida de la lengua, la lengua que se está perdiendo sufre cambios que hacen  su lenguaje más similar a la lengua a la que están cambiando gradualmente. A menudo los hablantes reemplazan elementos de propia lengua con algo de la lengua a la que están evolucionando . 
+
+Las consecuencias en la gramática pueden ser: 
+
+* Sobregeneralización 
+* Pérdida de contrastes fonológicos.
+* Variabilidad
+* Cambios en el orden de las palabras.
+* Pérdida morfológica.
+* Pérdida sintáctica.
+* Pérdida en la formación de palabras nuevas.
