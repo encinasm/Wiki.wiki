@@ -30,3 +30,11 @@ Las consecuencias en la gramática pueden ser:
 * Pérdida morfológica.
 * Pérdida sintáctica.
 * Pérdida en la formación de palabras nuevas.
+
+
+
+
+
+
+
+
