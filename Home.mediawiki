@@ -1,2 +1,6 @@
 =Glotofagia= 
-La ''glotofagia'' se produce cuando una lengua pierde a su último hablante nativo.
+La '''glotofagia''' se produce cuando una lengua pierde a su último hablante nativo.
+
+==Tipos de glotofagia== 
+* Gradual
+* De abajo hacia arriba: esto se  produce cuando el cambio lingüístico comienza en un entorno de bajo nivel.
